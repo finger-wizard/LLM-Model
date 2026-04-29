@@ -1,0 +1,18 @@
+# model files
+*.pt
+
+# python cache
+__pycache__/
+*.pyc
+
+# virtual environments
+venv/
+.env/
+cuda/
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# system files
+.DS_Store
+Thumbs.db
