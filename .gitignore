@@ -16,3 +16,7 @@ cuda/
 # system files
 .DS_Store
 Thumbs.db
+
+# datasets
+*.txt
+!vocab.txt
