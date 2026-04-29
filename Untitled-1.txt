@@ -1,0 +1,31 @@
+tokenizer->int to str or vice versa
+we are using the character level tokenizer ehich takes each char and converts into int level equivalent
+small vocab->larrge amount of tokens to converts
+word level tokenizer too large number of tokens
+sub word tokenizer bet char and word
+
+ml framewrok pytorch
+
+validation and training splits_>entire text documents
+text corpus 80 % training set 20 % validation set_> GENERATION ARE UNIQUE AND NOT EXACT COPY
+getnerate text like training dATA
+
+illustrate prrocessing on gpu
+block size - lenghth of each sequence
+batch size- how many doing at same time to scale model
+
+block 
+[.............]
+[.............]
+[.............]
+[.............]
+
+neural netqroks work with tensor... tensor muldim array
+need to familiarize audience with optimizers (AdamW, Adam, SGD, MSE…) no need to jump into the formulas, just what the optimizer does for us and some of the differences/similarities between them
+
+Mean Squared Error (MSE): MSE is a common loss function used in regression problems, where the goal is to predict a continuous output. It measures the average squared difference between the predicted and actual values, and is often used to train neural networks for regression tasks.
+Gradient Descent (GD): is an optimization algorithm used to minimize the loss function of a machine learning model. The loss function measures how well the model is able to predict the target variable based on the input features. The idea of GD is to iteratively adjust the model parameters in the direction of the steepest descent of the loss function
+Momentum: Momentum is an extension of SGD that adds a "momentum" term to the parameter updates. This term helps smooth out the updates and allows the optimizer to continue moving in the right direction, even if the gradient changes direction or varies in magnitude. Momentum is particularly useful for training deep neural networks.
+RMSprop: RMSprop is an optimization algorithm that uses a moving average of the squared gradient to adapt the learning rate of each parameter. This helps to avoid oscillations in the parameter updates and can improve convergence in some cases.
+Adam: Adam is a popular optimization algorithm that combines the ideas of momentum and RMSprop. It uses a moving average of both the gradient and its squared value to adapt the learning rate of each parameter. Adam is often used as a default optimizer for deep learning models.
+AdamW: AdamW is a modification of the Adam optimizer that adds weight decay to the parameter updates. This helps to regularize the model and can improve generalization performance.
